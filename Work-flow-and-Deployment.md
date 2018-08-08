@@ -4,7 +4,7 @@ The way I envision this process can generally be broken down into the following 
 
 - Create an email marketing campaign structure that will collect customer data in a consistent manner and through a strategic marketing plan to be developed by Guilherme and Carlos until the August 10th, 2018. This plan should contain a specified: 
 
-1. **Customer Journey:** develop a series of paths that can be taken by each user in our website and email marketing strategies. This costumer Journey, its automation and data collection and analysis will be developed on [Get Response](https://www.getresponse.com/) and integrated with [Shopify](https://www.shopify.com/).  
+1. **Customer Journey:** develop a series of paths that can be taken by each user in our website and email marketing strategies. This costumer Journey, its automation and data collection and analysis will be developed on [Get Response](https://www.getresponse.com/) and integrated with [Shopify](https://www.shopify.com/).  `
 
 The way I see it today Carlos is better prepared and willing to produce a convincing market story, carry out calls on a regular basis, not to mention social media interaction which can result in a very interesting complement to our already existing Granite and Marble Customer Base, although this must be seen as "collateral" benefit only. 
 
@@ -24,8 +24,8 @@ The Audience section below provides a tremendous amount of data about the websit
 
 ![Analytics Variables and Properties](https://www.pinterest.co.uk/pin/190980840427861832/)
 
+## Customer Acquisition
 
-## **Customer Acquisition **
 Get Response comes with an integrated CRM and this the main hub for Carlos activities which will be
 
 1. Marketing Campaign Implementation
@@ -33,7 +33,7 @@ Get Response comes with an integrated CRM and this the main hub for Carlos activ
 3. Social Community Interaction via Facebook  
 4. Scaling of 4 Instagram (each with 1000+ followers atm)
 5. Scaling of a Facebook profile related to granite and marble with 2000+ granite leads 
-6. Social Media automation via HootSuite 
+6. Social Media automation via [Hootsuite](http://hootsuite.com/)
 
 Yet an important part of customer acquisition is calling activity. To this end I will dedicate time to reach out to my previous client via phone and Carlos shall work on it following a more structured logic (30 being the least number of leads reached out to in any given day. 
  
