@@ -1,4 +1,4 @@
-Our motivation should be laid down, and further reviews are needed but that is more than enough to get us started. 
+Our motivation should be laid down by now, and further presentation review is necessary if the project moves after stage 1 where we will deliver our Minimum Viable Product
 
 The way I envision this process can generally be broken down into the following steps: 
 
