@@ -8,7 +8,9 @@ Mission: Formally sign a service agreement with 8 American Customers until Novem
 The current project contributors and their functions: 
 
 **Alejandro Mendoza: Operations (US)**
+
 **Guilherme Nicoli: Web Development (Brazil)** 
+
 **Carlos Libardi: Sales and Operations (Spain)**
 
 The contributors to the project have the right to make comments that can result in product modification's via git hub pull request model which can be better understood with the easy to read GitHub's [Documentation](https://help.github.com/articles/about-pull-requests/) 
